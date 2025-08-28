@@ -1,9 +1,11 @@
 import KaraibaLayout from "@/template/Layout";
-import KaraibaKanban from "@/template/Kanban";
+import DeliveryApp from "@/template/DeliveryApp";
+import { Toaster } from "@/components/ui/toaster";
 
 const App = () => (
-  <KaraibaLayout title="Painel de Pedidos" subtitle="Bem-vindo">
-    <KaraibaKanban />
+  <KaraibaLayout>
+    <DeliveryApp />
+    <Toaster />
   </KaraibaLayout>
 );
 
